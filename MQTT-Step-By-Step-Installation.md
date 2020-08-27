@@ -6,7 +6,7 @@ Copy code from: https://github.com/yogeshshivramjadhav/MQTT.git
 ### https://mosquitto.org/download/ and install exe .
 ----------------------------------------------------------------------------------------------------------
 ## Step 2:
-###  After installation path will be run cmd in run as admin mode and switch path to 
+###  After installation  , run cmd in run as admin mode and switch path to 
 ### 	C:\Program Files\Mosquito
 ----------------------------------------------------------------------------------------------------------
 ## Step 3: 
